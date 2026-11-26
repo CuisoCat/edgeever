@@ -2,7 +2,7 @@
 
 [简体中文](CONTRIBUTING.zh-CN.md) | English
 
-Thank you for contributing to EdgeEver. A Fork used for Cloudflare deployment can also be used for code contributions, but deployment and development must use different branches.
+Thank you for contributing to EdgeEver. A Fork used for Cloudflare deployment can also be used for code contributions, but deployment and development must use different branches.test。
 
 ## Keep the deployment branch separate
 
