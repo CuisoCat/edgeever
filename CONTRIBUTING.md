@@ -23,7 +23,7 @@ Clone your Fork and add the official repository as `upstream`:
 git clone https://github.com/<your-account>/edgeever.git
 cd edgeever
 git remote add upstream https://github.com/tianma-if/edgeever.git
-git fetch upstream
+git fetch upstream 
 ```
 
 Create a new branch from the official latest `main`, not from the deployment branch:
