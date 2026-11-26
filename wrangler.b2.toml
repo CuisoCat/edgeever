@@ -1,3 +1,4 @@
+# trigger build
 name = "edgeever"
 main = ".wrangler/edgeever-worker/index.js"
 compatibility_date = "2026-06-26"
